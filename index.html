@@ -1,0 +1,995 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Anniversary ❤️</title>
+
+<style>
+
+/* ================= GENERAL ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #350009;
+    color: white;
+    overflow-x: hidden;
+}
+
+.page {
+    display: none;
+    min-height: 100vh;
+    animation: fade 1s ease;
+}
+
+.page.active {
+    display: flex;
+}
+
+@keyframes fade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+button {
+    font-family: inherit;
+}
+
+/* ================= HOME ================= */
+
+#home {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: #790000;
+    padding: 30px;
+}
+
+#home h1 {
+    font-size: clamp(30px, 6vw, 55px);
+    font-style: italic;
+    margin-bottom: 45px;
+}
+
+.envelope {
+    font-size: 100px;
+    cursor: pointer;
+    animation: heartbeat 1.5s infinite;
+    transition: .3s;
+}
+
+.envelope:hover {
+    transform: scale(1.2);
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+.hint {
+    margin-top: 30px;
+    font-size: 15px;
+    font-style: italic;
+}
+
+/* ================= GIFTS ================= */
+
+#gifts {
+    background: #790000;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 20px;
+}
+
+.section-title {
+    font-size: 40px;
+    text-align: center;
+    font-style: italic;
+    margin-bottom: 50px;
+}
+
+.gifts-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+}
+
+.gift {
+    text-align: center;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.gift:hover {
+    transform: translateY(-12px) scale(1.08);
+}
+
+.gift span {
+    display: block;
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.gift p {
+    font-size: 18px;
+}
+
+.back {
+    margin-top: 45px;
+    background: transparent;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    text-decoration: underline;
+    border: none;
+}
+
+/* ================= LOVE LETTER ================= */
+
+#letter {
+    background: #790000;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 15px;
+}
+
+.letter-card {
+    background: #fff8f0;
+    color: #5b2929;
+    max-width: 700px;
+    width: 100%;
+    padding: 45px 35px;
+    border-radius: 8px;
+    line-height: 2;
+    text-align: center;
+    box-shadow: 0 10px 40px #310000;
+}
+
+.letter-card h2 {
+    margin-bottom: 25px;
+    color: #9b0000;
+    font-style: italic;
+}
+
+/* ================= FLOWERS PAGE ================= */
+
+.flowers-page {
+    position: relative;
+    background: linear-gradient(
+        180deg,
+        #350009,
+        #72001e,
+        #3b0010
+    );
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: center;
+    padding: 65px 20px;
+    overflow: hidden;
+}
+
+.flower-title {
+    color: #ffd5e2;
+    font-size: clamp(28px, 5vw, 48px);
+    margin-bottom: 15px;
+    animation: titleAppear 2s ease;
+    z-index: 2;
+}
+
+.flower-subtitle {
+    color: #f9b8ce;
+    font-size: 18px;
+    font-style: italic;
+    margin-bottom: 20px;
+    z-index: 2;
+}
+
+@keyframes titleAppear {
+    from {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* FLOWER GARDEN */
+
+.flower-garden {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 30px;
+    height: 280px;
+    margin: 35px 0;
+    z-index: 2;
+}
+
+.flower {
+    position: relative;
+    width: 65px;
+    height: 220px;
+    transform-origin: bottom;
+    animation: grow 2s ease backwards,
+               flowerSway 4s ease-in-out infinite;
+}
+
+.flower2 { animation-delay: .3s; }
+.flower3 { animation-delay: .6s; }
+.flower4 { animation-delay: .9s; }
+.flower5 { animation-delay: 1.2s; }
+
+@keyframes grow {
+    from {
+        transform: scaleY(0);
+        opacity: 0;
+    }
+    to {
+        transform: scaleY(1);
+        opacity: 1;
+    }
+}
+
+@keyframes flowerSway {
+    0%, 100% { rotate: -3deg; }
+    50% { rotate: 3deg; }
+}
+
+.stem {
+    position: absolute;
+    width: 5px;
+    height: 145px;
+    background: linear-gradient(#72b96e, #246b39);
+    bottom: 0;
+    left: 30px;
+    border-radius: 10px;
+}
+
+.stem::before,
+.stem::after {
+    content: "";
+    position: absolute;
+    width: 30px;
+    height: 15px;
+    background: #58a45c;
+    border-radius: 100% 0;
+}
+
+.stem::before {
+    top: 55px;
+    left: -27px;
+    transform: rotate(20deg);
+}
+
+.stem::after {
+    top: 90px;
+    left: 3px;
+    transform: rotate(-30deg);
+}
+
+/* PETALS */
+
+.petals {
+    position: absolute;
+    top: 0;
+    left: 5px;
+    width: 55px;
+    height: 55px;
+    animation: bloom 1.8s ease backwards;
+}
+
+.flower2 .petals { animation-delay: .3s; }
+.flower3 .petals { animation-delay: .6s; }
+.flower4 .petals { animation-delay: .9s; }
+.flower5 .petals { animation-delay: 1.2s; }
+
+.petals span {
+    position: absolute;
+    width: 23px;
+    height: 29px;
+    background: #ff8fb6;
+    border-radius: 50%;
+    top: 13px;
+    left: 16px;
+    transform-origin: center 15px;
+}
+
+.petals span:nth-child(1) {
+    transform: rotate(0deg) translateY(-14px);
+}
+
+.petals span:nth-child(2) {
+    transform: rotate(72deg) translateY(-14px);
+}
+
+.petals span:nth-child(3) {
+    transform: rotate(144deg) translateY(-14px);
+}
+
+.petals span:nth-child(4) {
+    transform: rotate(216deg) translateY(-14px);
+}
+
+.petals span:nth-child(5) {
+    transform: rotate(288deg) translateY(-14px);
+}
+
+.center {
+    position: absolute;
+    top: 19px;
+    left: 23px;
+    width: 17px;
+    height: 17px;
+    background: #ffdf77;
+    border-radius: 50%;
+}
+
+@keyframes bloom {
+    from { transform: scale(0); }
+    to { transform: scale(1); }
+}
+
+.garden-message {
+    color: #ffd3e2;
+    font-size: 23px;
+    font-style: italic;
+    margin: 20px 0 50px;
+}
+
+/* ================= MESSAGE CARDS ================= */
+
+.message-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    width: 100%;
+    max-width: 850px;
+    z-index: 2;
+}
+
+.message-card {
+    background: rgba(255, 224, 235, 0.10);
+    border: 1px solid rgba(255, 190, 215, .4);
+    border-radius: 18px;
+    padding: 30px 20px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 25px rgba(0,0,0,.15);
+    transition: .4s;
+    animation: cardAppear 1.2s ease both;
+}
+
+.message-card:nth-child(2) { animation-delay: .3s; }
+.message-card:nth-child(3) { animation-delay: .6s; }
+.message-card:nth-child(4) { animation-delay: .9s; }
+
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.message-card:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 190, 215, .2);
+}
+
+.message-card span {
+    font-size: 38px;
+}
+
+.message-card h3 {
+    color: #ffc5d9;
+    margin: 15px 0;
+    font-size: 21px;
+}
+
+.message-card p {
+    color: #fff0f5;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* FINAL MESSAGE */
+
+.final-love {
+    max-width: 650px;
+    margin: 90px 0 30px;
+    padding: 40px 25px;
+    border-top: 1px solid #eaa2bb;
+    border-bottom: 1px solid #eaa2bb;
+    z-index: 2;
+}
+
+.heart-big {
+    font-size: 60px;
+    animation: heartbeat 1.5s infinite;
+    margin-bottom: 20px;
+}
+
+.final-love h2 {
+    color: #ffc7da;
+    font-style: italic;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.final-love p {
+    color: #ffe4ed;
+    line-height: 1.9;
+    font-size: 17px;
+}
+
+.signature {
+    margin-top: 25px;
+    font-style: italic;
+    font-size: 21px !important;
+    color: #ffabc9 !important;
+}
+
+/* ================= FALLING PETALS ================= */
+
+.petal {
+    position: fixed;
+    top: -30px;
+    z-index: 1;
+    pointer-events: none;
+    font-size: 20px;
+    animation: falling 7s linear forwards;
+}
+
+@keyframes falling {
+    0% {
+        transform: translateY(-20px) rotate(0deg);
+        opacity: 0;
+    }
+    10% { opacity: 1; }
+    100% {
+        transform: translateY(110vh) rotate(600deg);
+        opacity: 0;
+    }
+}
+
+/* ================= FLOATING HEARTS ================= */
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    color: #ff9bbd;
+    font-size: 20px;
+    pointer-events: none;
+    animation: floatHeart 6s linear forwards;
+    z-index: 10;
+}
+
+@keyframes floatHeart {
+    from {
+        transform: translateY(0) rotate(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* ================= MEMORIES ================= */
+
+#memories {
+    background: #790000;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+.memory-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 850px;
+    width: 100%;
+}
+
+.memory {
+    background: #fff8f0;
+    padding: 10px;
+    color: #4b1717;
+    transform: rotate(-2deg);
+    transition: .4s;
+    text-align: center;
+}
+
+.memory:nth-child(even) {
+    transform: rotate(3deg);
+}
+
+.memory:hover {
+    transform: scale(1.08) rotate(0);
+    z-index: 2;
+}
+
+.memory img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.memory p {
+    padding: 12px 5px;
+    font-style: italic;
+}
+
+.final-text {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 24px;
+    font-style: italic;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width: 600px) {
+
+    .memory-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .memory img {
+        height: 130px;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+
+    .letter-card {
+        padding: 30px 20px;
+    }
+
+    .message-container {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+    }
+
+    .flower-garden {
+        gap: 10px;
+        transform: scale(.85);
+    }
+
+    .flower-title {
+        font-size: 29px;
+    }
+
+    .garden-message {
+        font-size: 19px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ================= PAGE 1 : HOME ================= -->
+
+<section id="home" class="page active">
+
+    <h1>Happy New Year, Tita ! ❤️</h1>
+
+    <div class="envelope" onclick="showPage('gifts')">
+        💌
+    </div>
+
+    <p class="hint">
+        Tap the envelope for the surprise.
+    </p>
+
+</section>
+
+
+<!-- ================= PAGE 2 : GIFTS ================= -->
+
+<section id="gifts" class="page">
+
+    <h1 class="section-title">Gifts for you ❤️</h1>
+
+    <div class="gifts-container">
+
+        <div class="gift" onclick="showPage('letter')">
+            <span>💌</span>
+            <p>Message</p>
+        </div>
+
+        <div class="gift" onclick="showPage('memories')">
+            <span>🧸</span>
+            <p>Teddy Bear</p>
+        </div>
+
+        <div class="gift" onclick="showPage('flowers')">
+            <span>💐</span>
+            <p>Flowers</p>
+        </div>
+
+    </div>
+
+    <button class="back" onclick="showPage('home')">
+        ← Back
+    </button>
+
+</section>
+
+
+<!-- ================= PAGE 3 : LETTER ================= -->
+
+<section id="letter" class="page">
+
+    <div class="letter-card">
+
+        <h2>My Love ❤️</h2>
+
+        <p>
+            Today marks another beautiful chapter
+            of our journey together.
+        </p>
+
+        <br>
+
+        <p>
+            I want you to know how special you are
+            to me. Every moment with you is a gift.
+            Your smile makes my days brighter,
+            and your presence makes my life better.
+        </p>
+
+        <br>
+
+        <p>
+            Thank you for every laugh, every hug,
+            every beautiful memory and every moment
+            we have shared.
+        </p>
+
+        <br>
+
+        <p>
+            I hope we continue making beautiful
+            memories together.
+        </p>
+
+        <br>
+
+        <h2>Forever Yours ❤️</h2>
+
+    </div>
+
+    <button class="back" onclick="showPage('gifts')">
+        ← Back to gifts
+    </button>
+
+</section>
+
+
+<!-- ================= PAGE 4 : FLOWERS ================= -->
+
+<section id="flowers" class="page flowers-page">
+
+    <h1 class="flower-title">
+        For the most beautiful girl ❤️
+    </h1>
+
+    <p class="flower-subtitle">
+        A little garden made with love...
+    </p>
+
+    <div class="flower-garden">
+
+        <div class="flower flower1">
+            <div class="stem"></div>
+            <div class="petals">
+                <span></span><span></span>
+                <span></span><span></span>
+                <span></span>
+            </div>
+            <div class="center"></div>
+        </div>
+
+        <div class="flower flower2">
+            <div class="stem"></div>
+            <div class="petals">
+                <span></span><span></span>
+                <span></span><span></span>
+                <span></span>
+            </div>
+            <div class="center"></div>
+        </div>
+
+        <div class="flower flower3">
+            <div class="stem"></div>
+            <div class="petals">
+                <span></span><span></span>
+                <span></span><span></span>
+                <span></span>
+            </div>
+            <div class="center"></div>
+        </div>
+
+        <div class="flower flower4">
+            <div class="stem"></div>
+            <div class="petals">
+                <span></span><span></span>
+                <span></span><span></span>
+                <span></span>
+            </div>
+            <div class="center"></div>
+        </div>
+
+        <div class="flower flower5">
+            <div class="stem"></div>
+            <div class="petals">
+                <span></span><span></span>
+                <span></span><span></span>
+                <span></span>
+            </div>
+            <div class="center"></div>
+        </div>
+
+    </div>
+
+    <h2 class="garden-message">
+        Every flower is a reminder of you 🌷
+    </h2>
+
+    <!-- PERSONAL MESSAGES -->
+
+    <div class="message-container">
+
+        <div class="message-card">
+            <span>💗</span>
+            <h3>Why I love you</h3>
+            <p>
+                I love you because I can be myself around you without pretending to be someone else
+            </p>
+        </div>
+
+        <div class="message-card">
+            <span>🌹</span>
+            <h3>My favorite person</h3>
+            <p>
+                I wish I could pause time every time I'm with you.
+            </p>
+        </div>
+
+        <div class="message-card">
+            <span>✨</span>
+            <h3>My wish for us</h3>
+            <p>
+                I wish that no matter where life takes us, we always find our way back to each other
+            </p>
+        </div>
+
+        <div class="message-card">
+            <span>🦋</span>
+            <h3>One special promise</h3>
+            <p>
+                I promise to never stop falling in love with the little things about you
+            </p>
+        </div>
+
+    </div>
+
+    <!-- FINAL MESSAGE -->
+
+    <div class="final-love">
+
+        <div class="heart-big">❤️</div>
+
+        <h2>Forever and Always</h2>
+
+        <p>
+            If I could give you one thing in life,
+            I would give you the ability to see
+            yourself through my eyes.
+        </p>
+
+        <p class="signature">
+            With all my love ❤️
+        </p>
+
+    </div>
+
+    <button class="back" onclick="showPage('gifts')">
+        ← Back to gifts
+    </button>
+
+</section>
+
+
+<!-- ================= PAGE 5 : MEMORIES ================= -->
+
+<section id="memories" class="page">
+
+    <h1 class="section-title">
+        Memories Made With You ❤️
+    </h1>
+
+    <div class="memory-container">
+
+        <div class="memory">
+            <img src="h3.png" alt="Our first memory">
+            <p>Our first memory ❤️</p>
+        </div>
+
+        <div class="memory">
+            <img src="h2.jpg" alt="Beautiful day">
+            <p>A beautiful day</p>
+        </div>
+
+        <div class="memory">
+            <img src="h1.jpg" alt="Together">
+            <p>Always together</p>
+        </div>
+
+        <div class="memory">
+            <img src="h4.jpg" alt="Our love">
+            <p>My favorite person</p>
+        </div>
+
+        <div class="memory">
+            <img src="h5.jpg" alt="Sweet moments">
+            <p>Sweet moments</p>
+        </div>
+
+        <div class="memory">
+            <img src="h6.jpg" alt="Forever">
+            <p>Forever and always</p>
+        </div>
+
+    </div>
+
+    <p class="final-text">
+        I love you more every day ❤️
+    </p>
+
+    <button class="back" onclick="showPage('gifts')">
+        ← Back
+    </button>
+
+</section>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script>
+
+/* PAGE NAVIGATION */
+
+function showPage(pageId) {
+
+    document.querySelectorAll('.page').forEach(page => {
+        page.classList.remove('active');
+    });
+
+    document.getElementById(pageId).classList.add('active');
+
+    window.scrollTo(0, 0);
+
+    updateFlowerAnimation(pageId);
+
+}
+
+
+/* FALLING PETALS */
+
+let petalInterval;
+
+function startPetals() {
+
+    stopPetals();
+
+    petalInterval = setInterval(() => {
+
+        if (!document.getElementById('flowers').classList.contains('active')) {
+            return;
+        }
+
+        const petal = document.createElement('div');
+
+        petal.className = 'petal';
+
+        petal.innerHTML = ['🌸', '🌷', '💗'][Math.floor(Math.random() * 3)];
+
+        petal.style.left = Math.random() * 100 + 'vw';
+
+        petal.style.animationDuration =
+            (5 + Math.random() * 5) + 's';
+
+        petal.style.fontSize =
+            (15 + Math.random() * 18) + 'px';
+
+        document.body.appendChild(petal);
+
+        setTimeout(() => petal.remove(), 10000);
+
+    }, 400);
+
+}
+
+function stopPetals() {
+
+    clearInterval(petalInterval);
+
+}
+
+function updateFlowerAnimation(pageId) {
+
+    if (pageId === 'flowers') {
+
+        startPetals();
+
+    } else {
+
+        stopPetals();
+
+    }
+
+}
+
+
+/* FLOATING HEARTS */
+
+function createHeart() {
+
+    const activePage = document.querySelector('.page.active');
+
+    if (!activePage || activePage.id !== 'flowers') {
+        return;
+    }
+
+    const heart = document.createElement('div');
+
+    heart.className = 'heart';
+
+    heart.innerHTML = '❤️';
+
+    heart.style.left = Math.random() * 100 + 'vw';
+
+    heart.style.fontSize =
+        (15 + Math.random() * 20) + 'px';
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 6000);
+
+}
+
+setInterval(createHeart, 1200);
+
+</script>
+
+</body>
+</html>
